@@ -255,6 +255,7 @@ ADMIN_EMAIL=your_admin_email
 
 EMAIL_USER=your_email_address
 EMAIL_PASS=your_email_app_password
+```
 
 
 
@@ -290,7 +291,7 @@ Install the following before running Nexora:
 ### Step 1 – Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Nexora.git
+git clone https://github.com/ridhuragavan/Nexora.git
 cd Nexora
 ```
 
