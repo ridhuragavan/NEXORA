@@ -32,7 +32,7 @@ import { AdminSalary } from './pages/AdminSalary';
 import { AdminAttendance } from './pages/AdminAttendance';
 import { LeaveManagement } from './pages/LeaveManagement';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 
 type AppRole = 'admin' | 'employee';
 

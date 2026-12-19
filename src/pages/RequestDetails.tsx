@@ -17,7 +17,7 @@ import {
 import { PriorityBadge } from '../components/ui';
 import type { RequestItem, RequestStatus } from '../data/types';
 
-const API_URL = 'http://localhost:5000/api/requests';
+const API_URL = `${import.meta.env.VITE_API_URL || 'http://localhost:5000/api'}/requests`;
 
 type StatusHistoryItem = {
   id: number;

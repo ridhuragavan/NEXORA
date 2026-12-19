@@ -33,7 +33,7 @@ interface BackendLog {
   created_at?: string;
 }
 
-const API_URL = 'http://localhost:5000/api/workflow-logs?limit=100';
+const API_URL = `${import.meta.env.VITE_API_URL || 'http://localhost:5000/api'}/workflow-logs?limit=100`;
 const AUTO_REFRESH_MS = 30_000;
 
 function StatusCell({ status }: { status: LogStatus }) {

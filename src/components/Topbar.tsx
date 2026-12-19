@@ -2,8 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Bell, Menu, Search, X, AlertTriangle, CheckCircle2 } from 'lucide-react';
 
-const API_URL = 'http://localhost:5000/api/requests';
-const HEALTH_URL = 'http://localhost:5000/api/health';
+const API_URL = `${import.meta.env.VITE_API_URL || 'http://localhost:5000/api'}/requests`;
+const HEALTH_URL = `${import.meta.env.VITE_API_URL || 'http://localhost:5000/api'}/health`;
 
 type RequestRecord = {
   id?: string;

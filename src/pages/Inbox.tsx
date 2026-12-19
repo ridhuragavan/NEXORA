@@ -18,7 +18,7 @@ import type { RequestItem, RequestStatus } from '../data/types';
 import { supabase } from '../lib/supabase';
 
 const PAGE_SIZE = 10;
-const API_URL = 'http://localhost:5000/api/requests';
+const API_URL = `${import.meta.env.VITE_API_URL || 'http://localhost:5000/api'}/requests`;
 
 type Priority = 'urgent' | 'high' | 'medium' | 'low';
 
